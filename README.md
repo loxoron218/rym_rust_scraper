@@ -28,7 +28,7 @@ This application processes local HTML files containing Rate Your Music chart dat
    - `a.release span.ui_name_locale_original` - Release titles
 3. Extracted artist and release information is formatted as "Artist - Release" strings
 4. All entries from all files are aggregated into a single collection
-5. Results are written to a timestamped output file named `rym_charts-[timestamp].txt`
+5. Results are written to a timestamped output file named `rym-charts-[timestamp].txt`
 
 ## Usage
 
@@ -38,7 +38,7 @@ This application processes local HTML files containing Rate Your Music chart dat
    cargo run
    ```
 3. The application will process all `.html` files in the directory
-4. A new output file with the format `rym_charts-[timestamp].txt` will be created containing all extracted entries
+4. A new output file with the format `rym-charts-[timestamp].txt` will be created containing all extracted entries
 
 ## Output Format
 
@@ -55,7 +55,7 @@ Artist Name - Release Title
 ## Project Structure
 
 ```
-rym_rust_scraper/
+rym-rust-scraper/
 ├── Cargo.toml
 ├── Cargo.lock
 ├── src/

@@ -9,7 +9,7 @@ use scraper::{Html, Selector};
 
 /// The base name of the output file, without the extension.
 /// This constant is used to construct the final output filename with a timestamp.
-const OUTPUT_BASENAME: &str = "rym_charts";
+const OUTPUT_BASENAME: &str = "rym-charts";
 
 /// The main entry point of the Rate Your Music chart scraper application.
 ///

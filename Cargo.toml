@@ -1,5 +1,5 @@
 [package]
-name = "rym_rust_scraper"
+name = "rym-rust-scraper"
 version = "0.1.0"
 edition = "2024"
 
